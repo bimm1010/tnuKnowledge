@@ -97,20 +97,22 @@ function rebuildSmartIndex() {
 function checkDatabaseConsistency() {
   try {
     const qaDbFile = path.join(baseDir, 'etnu_full_qa_database.json');
+    const addFile = path.join(baseDir, 'verified_qa_additions.json');
     const idxFile = path.join(baseDir, 'etnu_knowledge_index.json');
     if (!fs.existsSync(qaDbFile)) return;
 
-    const qaList = JSON.parse(fs.readFileSync(qaDbFile, 'utf8'));
-    let idxQACount = 0;
-    if (fs.existsSync(idxFile)) {
-      try {
-        const idxData = JSON.parse(fs.readFileSync(idxFile, 'utf8'));
-        idxQACount = (idxData.qa || []).length;
-      } catch (_) {}
+    if (!fs.existsSync(idxFile)) {
+      console.log('\n⚠️ [CONSISTENCY] Chưa có file chỉ mục, đang tạo mới...');
+      rebuildSmartIndex();
+      return;
     }
 
-    if (qaList.length !== idxQACount) {
-      console.log(`\n⚠️ [CONSISTENCY] Phát hiện chênh lệch CSDL! Database: ${qaList.length} câu, Index: ${idxQACount} câu.`);
+    const idxMtime = fs.statSync(idxFile).mtimeMs;
+    const qaMtime = fs.statSync(qaDbFile).mtimeMs;
+    const addMtime = fs.existsSync(addFile) ? fs.statSync(addFile).mtimeMs : 0;
+
+    if (qaMtime > idxMtime || addMtime > idxMtime) {
+      console.log('\n⚠️ [CONSISTENCY] CSDL câu hỏi mới hơn chỉ mục, đang tái lập chỉ mục...');
       rebuildSmartIndex();
     }
   } catch (e) {

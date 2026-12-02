@@ -148,12 +148,24 @@ for (const filePath of mdFiles) {
 console.log(`✅ Đã bóc tách ${chunks.length} khối tri thức duy nhất từ Obsidian Vault (đã loại bỏ trùng lặp).`);
 
 const indexFile = path.join(baseDir, 'etnu_knowledge_index.json');
-const indexData = {
-  createdAt: new Date().toISOString(),
-  qa: indexedQA,
-  chunks
-};
-
-fs.writeFileSync(indexFile, JSON.stringify(indexData));
-const sizeKB = Math.round(fs.statSync(indexFile).size / 1024);
-console.log(`🎉 HOÀN TẤT! File chỉ mục mới: etnu_knowledge_index.json (${sizeKB} KB)`);
+let unchanged = false;
+if (fs.existsSync(indexFile)) {
+  try {
+    const prev = JSON.parse(fs.readFileSync(indexFile, 'utf8'));
+    if (JSON.stringify(prev.qa) === JSON.stringify(indexedQA) && JSON.stringify(prev.chunks) === JSON.stringify(chunks)) {
+      unchanged = true;
+    }
+  } catch (_) {}
+}
+if (unchanged) {
+  console.log('ℹ️ Chỉ mục không có thay đổi mới, giữ nguyên etnu_knowledge_index.json (tránh spam Git commit).');
+} else {
+  const indexData = {
+    createdAt: new Date().toISOString(),
+    qa: indexedQA,
+    chunks
+  };
+  fs.writeFileSync(indexFile, JSON.stringify(indexData));
+  const sizeKB = Math.round(fs.statSync(indexFile).size / 1024);
+  console.log(`🎉 HOÀN TẤT! File chỉ mục mới: etnu_knowledge_index.json (${sizeKB} KB)`);
+}
