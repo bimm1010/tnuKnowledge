@@ -5,8 +5,10 @@ const { execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 
-const wstoken = '0dbcb4e17f9b914e0118f6d5ef55ae54';
-const userid = '25451';
+const { getValidMoodleAuth } = require('./moodle_auth');
+
+let wstoken = '0dbcb4e17f9b914e0118f6d5ef55ae54';
+let userid = '25451';
 const baseDir = __dirname;
 
 function callMoodle(wsfunction, params = {}) {
@@ -25,11 +27,19 @@ function callMoodle(wsfunction, params = {}) {
 
 async function run() {
   console.log('🚀 Bắt đầu quét và xây dựng Knowledge Base eTNU...');
-  
+
+  const auth = await getValidMoodleAuth();
+  wstoken = auth.wstoken;
+  userid = auth.userid || '25451';
+  if (!auth.valid) {
+    console.error(`❌ [AUTH ERROR] Không thể xác thực Moodle API (${auth.error}): ${auth.message}`);
+    return;
+  }
+
   // 1. Lấy danh sách khóa học
   const courses = callMoodle('core_enrol_get_users_courses', { userid });
   if (!courses || !Array.isArray(courses)) {
-    console.error('Không thể lấy danh sách khóa học!');
+    console.error('Không thể lấy danh sách khóa học!', courses && courses.message ? courses.message : '');
     return;
   }
   

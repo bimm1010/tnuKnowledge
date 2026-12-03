@@ -13,6 +13,7 @@ const http = require('http');
 const https = require('https');
 const { execSync, fork } = require('child_process');
 
+const { getValidMoodleAuth, saveEnvKey } = require('./moodle_auth');
 const baseDir = __dirname;
 const PORT = 8888;
 
@@ -279,6 +280,14 @@ setTimeout(checkAndPullGit, 5000);
 // 9. HTTP Webhook Server (Port 8888)
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host}`);
+
+  // API cấp & tự động làm mới wstoken tập trung cho n8n và các worker nội bộ
+  if (url.pathname === '/token' && req.method === 'GET') {
+    const force = url.searchParams.get('refresh') === '1';
+    const auth = await getValidMoodleAuth(force);
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify(auth));
+  }
 
   if (url.pathname === '/health') {
     let indexStats = { qa: 0, chunks: 0 };
