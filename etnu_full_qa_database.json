@@ -5675,5 +5675,382 @@
       "D. k=1 n=1"
     ],
     "correctAnswer": "D. k=1 n=1"
+  },
+  {
+    "courseCode": "COURSE_11514",
+    "courseName": "Cơ sở dữ liệu",
+    "quizName": "Bài luyện tập 1",
+    "question": "Đâu KHÔNG phải là một hệ quản trị CSDL?",
+    "options": [
+      "A. Oracle",
+      "B. Word",
+      "C. Access",
+      "D. Sql Server"
+    ],
+    "correctAnswer": "B. Word"
+  },
+  {
+    "courseCode": "COURSE_11514",
+    "courseName": "Cơ sở dữ liệu",
+    "quizName": "Bài luyện tập 1",
+    "question": "Theo ANSI-SPARC, kiến trúc của một hệ CSDL gồm có bao nhiêu mức:",
+    "options": [
+      "A. 3 mức",
+      "B. 4 mức",
+      "C. 2 mức",
+      "D. 1 mức"
+    ],
+    "correctAnswer": "A. 3 mức"
+  },
+  {
+    "courseCode": "COURSE_11514",
+    "courseName": "Cơ sở dữ liệu",
+    "quizName": "Bài luyện tập 1",
+    "question": "Mức vật lý còn được gọi là:",
+    "options": [
+      "A. Mức logic",
+      "B. Mức trong",
+      "C. Mức ngoài",
+      "D. Mức khái niệm"
+    ],
+    "correctAnswer": "B. Mức trong"
+  },
+  {
+    "courseCode": "COURSE_11514",
+    "courseName": "Cơ sở dữ liệu",
+    "quizName": "Bài luyện tập 1",
+    "question": "Mô hình nào được dùng trong việc mô tả dữ liệu ở các mức logic và khung nhìn?",
+    "options": [
+      "A. Mô hình phân cấp",
+      "B. Mô hình hợp nhất",
+      "C. Mô hình thực thể-liên kết",
+      "D. Mô hình hướng đối tượng"
+    ],
+    "correctAnswer": "C. Mô hình thực thể-liên kết"
+  },
+  {
+    "courseCode": "COURSE_11514",
+    "courseName": "Cơ sở dữ liệu",
+    "quizName": "Bài luyện tập 1",
+    "question": "Đâu không phải là một thành phần của mô hình dữ liệu",
+    "options": [
+      "A. Phần bảo mật",
+      "B. Phần mô tả các thao tác, định nghĩa các phép toán được phép trên dữ liệu",
+      "C. Phần mô tả cấu trúc của CSDL",
+      "D. Phần mô tả các ràng buộc toàn vẹn để đảm bảo sự chính xác của dữ liệu"
+    ],
+    "correctAnswer": "A. Phần bảo mật"
+  },
+  {
+    "courseCode": "COURSE_11514",
+    "courseName": "Cơ sở dữ liệu",
+    "quizName": "Bài luyện tập 1",
+    "question": "Đâu không phải là mô hình logic trên cơ sở bản ghi",
+    "options": [
+      "A. Mô hình phân cấp",
+      "B. Mô hình mạng",
+      "C. Mô hình quan hệ",
+      "D. Mô hình thực thể liên kết"
+    ],
+    "correctAnswer": "D. Mô hình thực thể liên kết"
+  },
+  {
+    "courseCode": "COURSE_11514",
+    "courseName": "Cơ sở dữ liệu",
+    "quizName": "Bài luyện tập 1",
+    "question": "Mô hình nào không phải thuộc nhóm các mô hình logic trên cơ sở đối tượng",
+    "options": [
+      "A. Mô hình thực thể-liên kết",
+      "B. Mô hình hướng đối tượng",
+      "C. Mô hình quan hệ",
+      "D. Mô hình dữ liệu ngữ nghĩa"
+    ],
+    "correctAnswer": "C. Mô hình quan hệ"
+  },
+  {
+    "courseCode": "COURSE_11514",
+    "courseName": "Cơ sở dữ liệu",
+    "quizName": "Bài luyện tập 1",
+    "question": "Đâu KHÔNG phải là mức biểu diễn một CSDL?",
+    "options": [
+      "A. Mức ngoài",
+      "B. Mức trong",
+      "C. Mức liên kết",
+      "D. Mức khái niệm"
+    ],
+    "correctAnswer": "C. Mức liên kết"
+  },
+  {
+    "courseCode": "COURSE_11514",
+    "courseName": "Cơ sở dữ liệu",
+    "quizName": "Bài luyện tập 1",
+    "question": "Nguyên nhân chủ yếu nào làm cho mô hình quan hệ trở nên phổ biến nhất trong các mô hình",
+    "options": [
+      "A. Mô hình quan hệ tập trung vào các chi tiết cho biết dữ liệu được lưu trữ như thế nào",
+      "B. Mô hình quan hệ cho phép có nhiều khung nhìn hơn so với các mô hình khác.",
+      "C. Mô hình quan hệ không đòi hỏi người dùng phải có những hiểu biết ở mức vật lý về CSDL sẽ được truy cập",
+      "D. Mô hình quan hệ được hình thức hóa toán học tốt."
+    ],
+    "correctAnswer": "D. Mô hình quan hệ được hình thức hóa toán học tốt."
+  },
+  {
+    "courseCode": "COURSE_11514",
+    "courseName": "Cơ sở dữ liệu",
+    "quizName": "Bài luyện tập 1",
+    "question": "Khái niệm “mối quan hệ” (Relationship-R) được dùng trong mô hình nào?",
+    "options": [
+      "A. Mô hình quan hệ",
+      "B. Mô hình hướng đối tượng",
+      "C. Mô hình thực thể - liên kết",
+      "D. Mô hình mạng"
+    ],
+    "correctAnswer": "C. Mô hình thực thể - liên kết"
+  },
+  {
+    "courseCode": "COURSE_11536",
+    "courseName": "Lập trình hướng đối tượng",
+    "quizName": "Bài luyện tập 1",
+    "question": "Muốn chạy được chương trình java, chỉ cần cài phần mềm nào sau đây?",
+    "options": [
+      "A. Eclipse",
+      "B. JDK",
+      "C. Java Platform",
+      "D. Netbeans"
+    ],
+    "correctAnswer": "B. JDK"
+  },
+  {
+    "courseCode": "COURSE_11536",
+    "courseName": "Lập trình hướng đối tượng",
+    "quizName": "Bài luyện tập 1",
+    "question": "Tên biến nào sau KHÔNG hợp lệ?",
+    "options": [
+      "A. 2variable",
+      "B. _3_",
+      "C. variable2",
+      "D. _whatarevariable"
+    ],
+    "correctAnswer": "A. 2variable"
+  },
+  {
+    "courseCode": "COURSE_11536",
+    "courseName": "Lập trình hướng đối tượng",
+    "quizName": "Bài luyện tập 1",
+    "question": "Từ khóa nào thông báo với trình biên dịch rằng phương thức không trả về bất cứ giá trị nào khi được thực thi?",
+    "options": [
+      "A. private",
+      "B. int",
+      "C. void",
+      "D. public"
+    ],
+    "correctAnswer": "C. void"
+  },
+  {
+    "courseCode": "COURSE_11536",
+    "courseName": "Lập trình hướng đối tượng",
+    "quizName": "Bài luyện tập 1",
+    "question": "Một thiết kế cho một đối tượng phần mềm được gọi là gì?",
+    "options": [
+      "A. Thực thể - entity",
+      "B. Đối tượng - Object",
+      "C. Giao diện – interface",
+      "D. Lớp - class"
+    ],
+    "correctAnswer": "D. Lớp - class"
+  },
+  {
+    "courseCode": "COURSE_11536",
+    "courseName": "Lập trình hướng đối tượng",
+    "quizName": "Bài luyện tập 1",
+    "question": "Trong 2 câu sau, câu nào đúng? Câu nào sai?\nCâu 1: Một chương trình Java có thể chạy trên bất kỳ hệ điều hành nào?\nCâu 2: Java là ngôn ngữ lập trình hướng đối tượng",
+    "options": [
+      "A. Cả hai câu đều sai",
+      "B. Cả hai câu đều đúng",
+      "C. Câu 1 đúng, câu 2 sai",
+      "D. Câu 2 đúng, câu 1 sai"
+    ],
+    "correctAnswer": "B. Cả hai câu đều đúng"
+  },
+  {
+    "courseCode": "COURSE_11536",
+    "courseName": "Lập trình hướng đối tượng",
+    "quizName": "Bài luyện tập 1",
+    "question": "Đâu KHÔNG phải là đặc điểm của ngôn ngữ Java?",
+    "options": [
+      "A. An toàn",
+      "B. Khả chuyển",
+      "C. Đa dạng",
+      "D. Hướng đối tượng"
+    ],
+    "correctAnswer": "C. Đa dạng"
+  },
+  {
+    "courseCode": "COURSE_11536",
+    "courseName": "Lập trình hướng đối tượng",
+    "quizName": "Bài luyện tập 1",
+    "question": "Việc định nghĩa một lớp mới bằng cách mở rộng một lớp đã có là tính chất gì trong lập trình hướng đối tượng?",
+    "options": [
+      "A. Tính kế thừa",
+      "B. Tính bao gói",
+      "C. Tính trừu tượng",
+      "D. Tính đa hình"
+    ],
+    "correctAnswer": "A. Tính kế thừa"
+  },
+  {
+    "courseCode": "COURSE_11536",
+    "courseName": "Lập trình hướng đối tượng",
+    "quizName": "Bài luyện tập 1",
+    "question": "Khi biên dịch một file java ta được file nào trong các file sau?",
+    "options": [
+      "A. exe",
+      "B. class",
+      "C. bytecode",
+      "D. msi"
+    ],
+    "correctAnswer": "B. class"
+  },
+  {
+    "courseCode": "COURSE_11536",
+    "courseName": "Lập trình hướng đối tượng",
+    "quizName": "Bài luyện tập 1",
+    "question": "Hai đối tượng có thể giao tiếp với nhau thông qua:",
+    "options": [
+      "A. Truy xuất vào thuộc tính của đối tượng",
+      "B. Lời gọi hàm của đối tượng được yêu cầu",
+      "C. Truy xuất vào hành vi của đối tượng",
+      "D. Gọi hàm tạo của đối tượng"
+    ],
+    "correctAnswer": "B. Lời gọi hàm của đối tượng được yêu cầu"
+  },
+  {
+    "courseCode": "COURSE_11536",
+    "courseName": "Lập trình hướng đối tượng",
+    "quizName": "Bài luyện tập 1",
+    "question": "Phương thức nextLine thuộc lớp nào?",
+    "options": [
+      "A. Scanner",
+      "B. Integer",
+      "C. String",
+      "D. System"
+    ],
+    "correctAnswer": "A. Scanner"
+  },
+  {
+    "courseCode": "COURSE_11614",
+    "courseName": "Tập hợp và Đại số mệnh đề",
+    "quizName": "Bài luyện tập 1",
+    "question": "Ta gọi tổng của P với Q, ký hiệu P⊕Q, là một mệnh đề nhận giá trị đúng khi:",
+    "options": [
+      "A. P đúng; Q sai",
+      "B. Mệnh đề luôn nhận giá trị đúng với mọi giá trị của P và Q.",
+      "C. P sai; Q sai",
+      "D. P đúng; Q đúng"
+    ],
+    "correctAnswer": "A. P đúng; Q sai"
+  },
+  {
+    "courseCode": "COURSE_11614",
+    "courseName": "Tập hợp và Đại số mệnh đề",
+    "quizName": "Bài luyện tập 1",
+    "question": "Ta gọi P tương đương Q, ký hiệu P↔Q, là một mệnh đề nhận giá trị đúng khi:",
+    "options": [
+      "A. P đúng; Q sai",
+      "B. P đúng; Q đúng",
+      "C. P sai; Q đúng",
+      "D. Mệnh đề chỉ nhận giá trị sai với mọi giá trị của P, Q"
+    ],
+    "correctAnswer": "B. P đúng; Q đúng"
+  },
+  {
+    "courseCode": "COURSE_11614",
+    "courseName": "Tập hợp và Đại số mệnh đề",
+    "quizName": "Bài luyện tập 1",
+    "question": "Định nghĩa nào là đúng cho ký hiệu A ∩ B",
+    "options": [
+      "A. Hợp của A và B",
+      "B. Không có ký hiệu này",
+      "C. Giao của A và B",
+      "D. Hiệu của A và B"
+    ],
+    "correctAnswer": "C. Giao của A và B"
+  },
+  {
+    "courseCode": "COURSE_11614",
+    "courseName": "Tập hợp và Đại số mệnh đề",
+    "quizName": "Bài luyện tập 1",
+    "question": "Phát biểu nào sau đây KHÔNG là mệnh đề?",
+    "options": [
+      "A. 20 chia hết cho 5",
+      "B. x = y +3.",
+      "C. 3+1 =5",
+      "D. 2 + 2 = 4"
+    ],
+    "correctAnswer": "B. x = y +3."
+  },
+  {
+    "courseCode": "COURSE_11614",
+    "courseName": "Tập hợp và Đại số mệnh đề",
+    "quizName": "Bài luyện tập 1",
+    "question": "Định nghĩa nào là đúng cho ký hiệu A ∪ B",
+    "options": [
+      "A. Hiệu của A và B",
+      "B. Không có ký hiệu này",
+      "C. Giao của A và B",
+      "D. Hợp của A và B"
+    ],
+    "correctAnswer": "D. Hợp của A và B"
+  },
+  {
+    "courseCode": "COURSE_11614",
+    "courseName": "Tập hợp và Đại số mệnh đề",
+    "quizName": "Bài luyện tập 1",
+    "question": "Định nghĩa nào là đúng cho ký hiệu A  B",
+    "options": [
+      "A. Hiệu của A và B",
+      "B. Hợp của A và B",
+      "C. Không có ký hiệu này",
+      "D. Giao của A và B"
+    ],
+    "correctAnswer": "A. Hiệu của A và B"
+  },
+  {
+    "courseCode": "COURSE_11614",
+    "courseName": "Tập hợp và Đại số mệnh đề",
+    "quizName": "Bài luyện tập 1",
+    "question": "Cho A, B, C là các tập hợp. Hãy chỉ ra đẳng thức của tập A ∩ (B ∪ C)",
+    "options": [
+      "A. A ∪ B ∩ (A ∪ C)",
+      "B. (A ∩ B) ∩ C",
+      "C. (A ∩ B) ∪ (A ∩ C)",
+      "D. (A ∪ B) ∪ C"
+    ],
+    "correctAnswer": "C. (A ∩ B) ∪ (A ∩ C)"
+  },
+  {
+    "courseCode": "COURSE_11614",
+    "courseName": "Tập hợp và Đại số mệnh đề",
+    "quizName": "Bài luyện tập 1",
+    "question": "Câu nào sau đây KHÔNG là mệnh đề?",
+    "options": [
+      "A. Hai đường thẳng phân biệt không cắt nhau và không song song thì chéo nhau.",
+      "B. Hai đường thẳng chéo nhau thì không có điểm chung.",
+      "C. Hôm nay không là thứ Hai.",
+      "D. Nếu hôm nay trời nắng tôi sẽ đi chơi."
+    ],
+    "correctAnswer": "D. Nếu hôm nay trời nắng tôi sẽ đi chơi."
+  },
+  {
+    "courseCode": "COURSE_11614",
+    "courseName": "Tập hợp và Đại số mệnh đề",
+    "quizName": "Bài luyện tập 1",
+    "question": "Cho P là mệnh đề đúng. Hãy chỉ ra đâu là mệnh đề đúng trong số các mệnh đề dưới đây:",
+    "options": [
+      "A. P ∧ P̄",
+      "B. P ↔ P̄",
+      "C. P → P̄",
+      "D. P ∨ P̄"
+    ],
+    "correctAnswer": "D. P ∨ P̄"
   }
 ]
