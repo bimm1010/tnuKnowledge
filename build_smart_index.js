@@ -147,6 +147,60 @@ for (const filePath of mdFiles) {
 
 console.log(`✅ Đã bóc tách ${chunks.length} khối tri thức duy nhất từ Obsidian Vault (đã loại bỏ trùng lặp).`);
 
+// 3. Bổ sung chỉ mục từ giao_trinh_text/ của tất cả thư mục môn học (bao gồm các môn mới kéo về)
+const courseDirs = fs.readdirSync(baseDir).filter(f => {
+  const full = path.join(baseDir, f);
+  return (f.startsWith('https_tnu_aum_edu_vn') || /^A\d+/.test(f)) && fs.statSync(full).isDirectory();
+});
+
+let extraChunksCount = 0;
+for (const dirName of courseDirs) {
+  const textDir = path.join(baseDir, dirName, 'giao_trinh_text');
+  if (!fs.existsSync(textDir)) continue;
+
+  const codeMatch = dirName.match(/^(A\d{6})/);
+  const courseCode = codeMatch ? codeMatch[1] : dirName.replace('https_tnu_aum_edu_vn_course_view_php_id_', 'COURSE_');
+
+  const txtFiles = fs.readdirSync(textDir).filter(f => f.toLowerCase().endsWith('.txt'));
+  for (const txtFile of txtFiles) {
+    const filePath = path.join(textDir, txtFile);
+    const rawContent = fs.readFileSync(filePath, 'utf8');
+    const docName = path.basename(txtFile, '.txt').normalize('NFC');
+    const relPath = path.relative(baseDir, filePath);
+
+    let rawBlocks = rawContent.split(/--\s*\d+\s*of\s*\d+\s*--/gm);
+    if (rawBlocks.length <= 1) {
+      rawBlocks = rawContent.split(/\n\s*\n/g);
+    }
+
+    for (let idx = 0; idx < rawBlocks.length; idx++) {
+      const cleanBlock = normalizeText(rawBlocks[idx]);
+      if (cleanBlock.length < 35) continue;
+
+      const hash = crypto.createHash('md5').update(cleanBlock.toLowerCase()).digest('hex');
+      if (seenHashes.has(hash)) continue;
+      seenHashes.add(hash);
+
+      const tokens = Array.from(new Set(tokenize(cleanBlock)));
+      if (tokens.length < 3) continue;
+
+      chunks.push({
+        id: chunks.length,
+        courseCode,
+        docName,
+        relPath,
+        priority: 1,
+        slideIndex: idx + 1,
+        content: cleanBlock,
+        tokens
+      });
+      extraChunksCount++;
+    }
+  }
+}
+
+console.log(`✅ Đã bổ sung ${extraChunksCount} khối tri thức mới từ giao_trinh_text/ (Tổng cộng: ${chunks.length} khối).`);
+
 const indexFile = path.join(baseDir, 'etnu_knowledge_index.json');
 let unchanged = false;
 if (fs.existsSync(indexFile)) {
