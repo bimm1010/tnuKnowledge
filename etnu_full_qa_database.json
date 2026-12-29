@@ -5519,5 +5519,161 @@
     "userAnswerState": "Đúng",
     "explanation": "",
     "reference": ""
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 1",
+    "question": "Đoạn chương trình sau in ra màn hình thông tin gì?\n#include <stdio.h>\n#include<conio.h>\nvoid main()\n{ int x=5; double y=9.8;\nprintf(\"%d %5.4f\",x,y);\ngetch();\n}",
+    "options": [
+      "A. 5 9.80",
+      "B. 5 9.8000",
+      "C. Thông báo lỗi",
+      "D. 5 9.800"
+    ],
+    "correctAnswer": "B. 5 9.8000"
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 3",
+    "question": "Cho đoạn code sau:\nkhai bao int m;\nswitch (m)\n{\ncase 1: printf (“so cap ”);\ncase 2: printf (“trung cap ”);\ndefault: printf(“cao cap ”);\n}\nVới m=2 kết quả xuất ra màn hình sẽ là?",
+    "options": [
+      "A. sơ cấp",
+      "B. trung cấp",
+      "C. trung cấp cao cấp",
+      "D. Cao cấp"
+    ],
+    "correctAnswer": "C. trung cấp cao cấp"
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 3",
+    "question": "Cho đoạn code sau:\nif (biểu thức 1) khối lệnh 1;\nelse if (biểu thức 2) khối lệnh 2;\n.........\nelse if (biểu thức n-1) khối lệnh n-1;\nelse khối lệnh n;\nĐối với đoạn code trên thì khẳng định nào sau đây là SAI?",
+    "options": [
+      "A. Nếu n-1 biểu thức đầu đều có giá trị bằng 0 thì khối lệnh n được thực hiện",
+      "B. Khối lệnh n luôn được thực hiện",
+      "C. Chỉ một trong n khối lệnh trên được thực hiện",
+      "D. Nếu biểu thức thứ i là biểu thức đầu tiên khác 0 (i=1,...,n-1) khối lệnh i được thực hiện"
+    ],
+    "correctAnswer": "B. Khối lệnh n luôn được thực hiện"
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 3",
+    "question": "Giá trị của z là bao nhiêu sau khi thực hiện đoạn code sau?\nint x=3, y, z ;\nif (x<5) {y=7; z=2;}\nelse z=4;",
+    "options": [
+      "A. 2",
+      "B. Thông báo lỗi",
+      "C. 3",
+      "D. 4"
+    ],
+    "correctAnswer": "A. 2"
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 3",
+    "question": "Cho đoạn lệnh sau:\nint x=1;\nswitch (x) {\ncase 0: x = 1;\ncase 1: x = 3;\ncase 2: x+=4;\ncase 3: x = 2;\ndefault: x += 2;\n}\nGiá trị của x sau khi thực hiện là bao nhiêu?",
+    "options": [
+      "A. 7",
+      "B. 1",
+      "C. 3",
+      "D. 4"
+    ],
+    "correctAnswer": "D. 4"
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 4",
+    "question": "Cho đoạn lệnh:\nint n;\nfor (n = 0; n < 25; n++)\nif (n == 10)\ncontinue;\nelse\nprintf(\"%d \", n);\nĐoạn lệnh trên thực hiện tương đương với đoạn lệnh nào sau đây?",
+    "options": [
+      "A. int n = 0; while (n < 25) { if (n != 10) printf(\"%d \", n); n++; }",
+      "B. int n = 0; while (n < 25) switch (++n) { case 10: break; default: printf(\"%d \", n);}",
+      "C. int n = 0; L1: if (n >= 25) goto L1; if (n != 10) printf(\"%d \", n);",
+      "D. int n = 0; L1: if (n >= 25) goto L1;"
+    ],
+    "correctAnswer": "A. int n = 0; while (n < 25) { if (n != 10) printf(\"%d \", n); n++; }"
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 1",
+    "question": "Đoạn chương trình sau in ra màn hình thông tin gì?\n#include<stdio.h>\n#include<conio.h>\nvoid main()\n{\nint i =10;\nprintf(\"%o\",i);\ngetch();\n}",
+    "options": [
+      "A. 12",
+      "B. 10",
+      "C. 8",
+      "D. 0"
+    ],
+    "correctAnswer": "A. 12"
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 3",
+    "question": "Đoạn code sau có gây ra lỗi gì?\nint x=3,y,z ;\nif (x<5) y=7; z=2;\nelse z=4;",
+    "options": [
+      "A. Lỗi do sử dụng sai cú pháp lệnh if",
+      "B. Không có lỗi",
+      "C. Lỗi do khai báo biến sai",
+      "D. Lỗi do thiếu dấu chấm phẩy"
+    ],
+    "correctAnswer": "A. Lỗi do sử dụng sai cú pháp lệnh if"
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 1",
+    "question": "Đoạn chương trình sau có bao nhiêu lỗi ?\n#include <stdio.h>\nvoid main()\n{\nint sum;\nsum=453+343\nprintf(\"Ket qua la \", sum);\n}",
+    "options": [
+      "A. 4",
+      "B. 1",
+      "C. 2",
+      "D. 3"
+    ],
+    "correctAnswer": "C. 2"
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 3",
+    "question": "Kết xuất của đoạn code sau là gì?\nint x = 35;int y = 45;int z;\nif (x > y) z = x + y;\nelse z = y - x;\nprintf(\"%d %d %d\", x, y, z) ;",
+    "options": [
+      "A. 35 45 -10",
+      "B. 35 45 80",
+      "C. 35 45 0",
+      "D. 35 45 10"
+    ],
+    "correctAnswer": "D. 35 45 10"
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 1",
+    "question": "Chương trình sau có bao nhiêu lỗi lúc biên dịch?\n#include <stdio.h>\n#include <conio.h>\nvoid main()\n{\nprintf(\"%c\",\"Hello\");\ngetch();\n}",
+    "options": [
+      "A. 0",
+      "B. 3",
+      "C. 1",
+      "D. 2"
+    ],
+    "correctAnswer": "A. 0"
+  },
+  {
+    "courseCode": "A065200",
+    "courseName": "Nhập môn lập trình C",
+    "quizName": "Bài luyện tập 3",
+    "question": "int n=3, m=4, k=5;\nif (m*m >n*k && 2*m+3*n> 4*k) m=n=k=0;\nelse m=n=k=1;\nSau khi thực thi code trên, trị của biến k và n là bao nhiêu?",
+    "options": [
+      "A. k=0 n=0",
+      "B. k=0 n=1",
+      "C. k=1 n=0",
+      "D. k=1 n=1"
+    ],
+    "correctAnswer": "D. k=1 n=1"
   }
 ]
